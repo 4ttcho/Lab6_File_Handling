@@ -1,0 +1,5 @@
+Student: Alcantara
+Student ID: TUPM-26-1830
+Seed digit: 0
+ID sum: 20
+Verification value: 180

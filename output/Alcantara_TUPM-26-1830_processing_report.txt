@@ -1,0 +1,12 @@
+PYTHON FILE-HANDLING PROCESSING REPORT
+----------------------------------------
+Last Name: Alcantara
+Student ID: TUPM-26-1830
+Seed Digit: 0
+ID Sum: 20
+Verification Value: 180
+Dataset Sample Size: 70
+Valid Records: 70
+Average Global Active Power: 4.022
+JSON File: Alcantara_TUPM-26-1830_record.json
+Backup File: Alcantara_TUPM-26-1830_record.csv
